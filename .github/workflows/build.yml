@@ -2,6 +2,7 @@ name: Compilation du mod
 
 on:
   push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -32,3 +33,10 @@ jobs:
           tag_name: build-${{ github.run_number }}
           name: Rupture Stellaire (build ${{ github.run_number }})
           files: build/libs/*.jar
+      - name: Publier le jar sur la branche dist
+        run: |
+          mkdir dist && cp build/libs/*.jar dist/
+          cd dist
+          git init -q && git checkout -q -b dist
+          git add . && git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "build ${{ github.run_number }}"
+          git push -qf "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" dist
