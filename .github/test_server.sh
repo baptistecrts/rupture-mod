@@ -2,7 +2,7 @@
 set -u
 cd srv
 mkfifo cmd
-( tail -f cmd | java -Xmx3G @libraries/net/minecraftforge/forge/1.20.1-47.4.28/unix_args.txt nogui > test-output.txt 2>&1 ) &
+java -Xmx3G @libraries/net/minecraftforge/forge/1.20.1-47.4.28/unix_args.txt nogui < cmd > test-output.txt 2>&1 &
 exec 3>cmd
 for i in $(seq 1 240); do
   if grep -q "Done (" test-output.txt; then break; fi
@@ -35,7 +35,9 @@ sleep 75
 send "rupture"
 send "stop"
 sleep 15
-echo "=== RÉSUMÉ ==="
-grep -nE "ERROR|Exception|Couldn't|Failed|Unknown|Invalid|No such|missing" test-output.txt | grep -v "Configuration file" | head -80 || true
-echo "=== SORTIES DES COMMANDES ==="
-grep -nE "rupture|Located|place|Spawned|Rupture|Assaut|Placed|Summoned" test-output.txt | tail -80
+echo "=== ERREURS ET AVERTISSEMENTS ==="
+grep -nE "ERROR|Exception|Couldn't|Failed to|Unknown|Invalid|No such|missing|Caused by" test-output.txt | grep -vE "Configuration file|Incorrect key|is missing mods.toml|uses unexpected schema" | head -120 || true
+echo "=== MOD RUPTURE ==="
+grep -niE "rupture" test-output.txt | grep -vE "Incorrect key|Configuration file" | head -80 || true
+echo "=== CONSOLE APRÈS DÉMARRAGE ==="
+sed -n '/Done (/,$p' test-output.txt | head -200
