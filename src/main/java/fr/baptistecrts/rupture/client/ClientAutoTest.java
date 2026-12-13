@@ -37,16 +37,16 @@ public final class ClientAutoTest {
         if (mc.level == null || mc.player == null) {
             idle++;
             if (idle % 100 == 0) RuptureMod.LOGGER.info("AutoTest attente {} écran {}", idle, mc.screen == null ? "aucun" : mc.screen.getClass().getName());
-            if (idle == 1200) shot(mc, "attente_ecran");
-            if (idle == 1300 && mc.screen != null) {
-                // Clique sur le bouton « continuer » d'un éventuel écran d'avertissement
+            if (idle % 200 == 150 && mc.screen instanceof net.minecraft.client.gui.screens.ConfirmScreen) {
                 for (var child : mc.screen.children()) {
                     if (child instanceof net.minecraft.client.gui.components.Button b) {
-                        String t = b.getMessage().getString().toLowerCase();
-                        RuptureMod.LOGGER.info("AutoTest bouton : {}", t);
+                        RuptureMod.LOGGER.info("AutoTest clic : {}", b.getMessage().getString());
+                        b.onPress();
+                        break;
                     }
                 }
             }
+            if (idle == 3000) shot(mc, "attente_ecran");
             return;
         }
         ticks++;
