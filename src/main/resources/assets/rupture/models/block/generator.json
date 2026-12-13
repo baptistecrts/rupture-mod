@@ -1,8 +1,343 @@
 {
-  "parent": "minecraft:block/orientable",
-  "textures": {
-    "top": "rupture:block/machine_top",
-    "front": "rupture:block/generator_front",
-    "side": "rupture:block/machine_side"
+ "parent": "minecraft:block/block",
+ "textures": {
+  "side": "rupture:block/machine_side",
+  "top": "rupture:block/machine_top",
+  "front": "rupture:block/generator_front",
+  "atlas": "rupture:block/machine_atlas",
+  "particle": "rupture:block/machine_side"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    3,
+    16
+   ],
+   "faces": {
+    "up": {
+     "texture": "#top"
+    },
+    "north": {
+     "texture": "#atlas",
+     "uv": [
+      12,
+      8,
+      16,
+      12
+     ]
+    },
+    "south": {
+     "texture": "#atlas",
+     "uv": [
+      12,
+      8,
+      16,
+      12
+     ]
+    },
+    "east": {
+     "texture": "#atlas",
+     "uv": [
+      12,
+      8,
+      16,
+      12
+     ]
+    },
+    "west": {
+     "texture": "#atlas",
+     "uv": [
+      12,
+      8,
+      16,
+      12
+     ]
+    },
+    "down": {
+     "texture": "#atlas",
+     "uv": [
+      12,
+      8,
+      16,
+      12
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    3,
+    3
+   ],
+   "to": [
+    14,
+    13,
+    13
+   ],
+   "faces": {
+    "north": {
+     "texture": "#front",
+     "uv": [
+      2,
+      3,
+      14,
+      13
+     ]
+    },
+    "south": {
+     "texture": "#side"
+    },
+    "east": {
+     "texture": "#side"
+    },
+    "west": {
+     "texture": "#side"
+    },
+    "up": {
+     "texture": "#atlas",
+     "uv": [
+      0,
+      0,
+      4,
+      4
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    4,
+    13,
+    4
+   ],
+   "to": [
+    12,
+    15,
+    12
+   ],
+   "faces": {
+    "north": {
+     "texture": "#atlas",
+     "uv": [
+      0,
+      0,
+      4,
+      4
+     ]
+    },
+    "south": {
+     "texture": "#atlas",
+     "uv": [
+      0,
+      0,
+      4,
+      4
+     ]
+    },
+    "east": {
+     "texture": "#atlas",
+     "uv": [
+      0,
+      0,
+      4,
+      4
+     ]
+    },
+    "west": {
+     "texture": "#atlas",
+     "uv": [
+      0,
+      0,
+      4,
+      4
+     ]
+    },
+    "up": {
+     "texture": "#atlas",
+     "uv": [
+      0,
+      0,
+      4,
+      4
+     ]
+    },
+    "down": {
+     "texture": "#atlas",
+     "uv": [
+      0,
+      0,
+      4,
+      4
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    11,
+    13,
+    11
+   ],
+   "to": [
+    13,
+    16,
+    13
+   ],
+   "faces": {
+    "up": {
+     "texture": "#atlas",
+     "uv": [
+      12,
+      12,
+      16,
+      16
+     ]
+    },
+    "north": {
+     "texture": "#atlas",
+     "uv": [
+      4,
+      12,
+      8,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#atlas",
+     "uv": [
+      4,
+      12,
+      8,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#atlas",
+     "uv": [
+      4,
+      12,
+      8,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#atlas",
+     "uv": [
+      4,
+      12,
+      8,
+      16
+     ]
+    },
+    "down": {
+     "texture": "#atlas",
+     "uv": [
+      4,
+      12,
+      8,
+      16
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    7,
+    15,
+    6
+   ],
+   "to": [
+    9,
+    16,
+    8
+   ],
+   "faces": {
+    "north": {
+     "texture": "#atlas",
+     "uv": [
+      8,
+      4,
+      12,
+      8
+     ],
+     "forge_data": {
+      "block_light": 15,
+      "sky_light": 15
+     }
+    },
+    "south": {
+     "texture": "#atlas",
+     "uv": [
+      8,
+      4,
+      12,
+      8
+     ],
+     "forge_data": {
+      "block_light": 15,
+      "sky_light": 15
+     }
+    },
+    "east": {
+     "texture": "#atlas",
+     "uv": [
+      8,
+      4,
+      12,
+      8
+     ],
+     "forge_data": {
+      "block_light": 15,
+      "sky_light": 15
+     }
+    },
+    "west": {
+     "texture": "#atlas",
+     "uv": [
+      8,
+      4,
+      12,
+      8
+     ],
+     "forge_data": {
+      "block_light": 15,
+      "sky_light": 15
+     }
+    },
+    "up": {
+     "texture": "#atlas",
+     "uv": [
+      8,
+      4,
+      12,
+      8
+     ],
+     "forge_data": {
+      "block_light": 15,
+      "sky_light": 15
+     }
+    },
+    "down": {
+     "texture": "#atlas",
+     "uv": [
+      8,
+      4,
+      12,
+      8
+     ],
+     "forge_data": {
+      "block_light": 15,
+      "sky_light": 15
+     }
+    }
+   }
   }
+ ]
 }

@@ -1,0 +1,310 @@
+{
+ "dimensions": {
+  "minecraft:overworld": {
+   "type": "minecraft:overworld",
+   "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:overworld",
+    "biome_source": {
+     "type": "minecraft:multi_noise",
+     "biomes": [
+      {
+       "biome": "rupture:ocean_acide",
+       "parameters": {
+        "temperature": [
+         -1,
+         1
+        ],
+        "humidity": [
+         -1,
+         1
+        ],
+        "continentalness": [
+         -1.2,
+         -0.19
+        ],
+        "erosion": [
+         -1,
+         1
+        ],
+        "weirdness": [
+         -1,
+         1
+        ],
+        "depth": 0.0,
+        "offset": 0.0
+       }
+      },
+      {
+       "biome": "rupture:plaines_rouillees",
+       "parameters": {
+        "temperature": [
+         0.2,
+         0.55
+        ],
+        "humidity": [
+         -1,
+         0.1
+        ],
+        "continentalness": [
+         -0.19,
+         1.0
+        ],
+        "erosion": [
+         -0.4,
+         1
+        ],
+        "weirdness": [
+         -1,
+         1
+        ],
+        "depth": 0.0,
+        "offset": 0.0
+       }
+      },
+      {
+       "biome": "rupture:desert_de_cendres",
+       "parameters": {
+        "temperature": [
+         0.55,
+         1
+        ],
+        "humidity": [
+         -1,
+         0.1
+        ],
+        "continentalness": [
+         -0.19,
+         1.0
+        ],
+        "erosion": [
+         -0.4,
+         1
+        ],
+        "weirdness": [
+         -1,
+         1
+        ],
+        "depth": 0.0,
+        "offset": 0.0
+       }
+      },
+      {
+       "biome": "rupture:foret_violette",
+       "parameters": {
+        "temperature": [
+         -0.45,
+         0.4
+        ],
+        "humidity": [
+         0.1,
+         1
+        ],
+        "continentalness": [
+         -0.19,
+         1.0
+        ],
+        "erosion": [
+         -0.4,
+         1
+        ],
+        "weirdness": [
+         -1,
+         1
+        ],
+        "depth": 0.0,
+        "offset": 0.0
+       }
+      },
+      {
+       "biome": "rupture:jungle_fongique",
+       "parameters": {
+        "temperature": [
+         0.4,
+         1
+        ],
+        "humidity": [
+         0.1,
+         1
+        ],
+        "continentalness": [
+         -0.19,
+         1.0
+        ],
+        "erosion": [
+         -0.4,
+         1
+        ],
+        "weirdness": [
+         -1,
+         1
+        ],
+        "depth": 0.0,
+        "offset": 0.0
+       }
+      },
+      {
+       "biome": "rupture:toundra_cristalline",
+       "parameters": {
+        "temperature": [
+         -1,
+         -0.45
+        ],
+        "humidity": [
+         -1,
+         1
+        ],
+        "continentalness": [
+         -0.19,
+         1.0
+        ],
+        "erosion": [
+         -0.4,
+         1
+        ],
+        "weirdness": [
+         -1,
+         1
+        ],
+        "depth": 0.0,
+        "offset": 0.0
+       }
+      },
+      {
+       "biome": "rupture:toundra_cristalline",
+       "parameters": {
+        "temperature": [
+         -1,
+         0.2
+        ],
+        "humidity": [
+         -1,
+         0.1
+        ],
+        "continentalness": [
+         -0.19,
+         1.0
+        ],
+        "erosion": [
+         -0.4,
+         1
+        ],
+        "weirdness": [
+         -1,
+         1
+        ],
+        "depth": 0.0,
+        "offset": 0.0
+       }
+      },
+      {
+       "biome": "rupture:pics_de_soufre",
+       "parameters": {
+        "temperature": [
+         -1,
+         1
+        ],
+        "humidity": [
+         -1,
+         1
+        ],
+        "continentalness": [
+         0.3,
+         1.0
+        ],
+        "erosion": [
+         -1,
+         -0.4
+        ],
+        "weirdness": [
+         -1,
+         1
+        ],
+        "depth": 0.0,
+        "offset": 0.0
+       }
+      },
+      {
+       "biome": "rupture:plaines_rouillees",
+       "parameters": {
+        "temperature": [
+         -1,
+         1
+        ],
+        "humidity": [
+         -1,
+         1
+        ],
+        "continentalness": [
+         -0.19,
+         0.3
+        ],
+        "erosion": [
+         -1,
+         -0.4
+        ],
+        "weirdness": [
+         -1,
+         1
+        ],
+        "depth": 0.0,
+        "offset": 0.0
+       }
+      },
+      {
+       "biome": "rupture:cavernes_lumineuses",
+       "parameters": {
+        "temperature": [
+         -1,
+         1
+        ],
+        "humidity": [
+         -1,
+         1
+        ],
+        "continentalness": [
+         -1,
+         1
+        ],
+        "erosion": [
+         -1,
+         1
+        ],
+        "weirdness": [
+         -1,
+         1
+        ],
+        "depth": [
+         0.25,
+         0.9
+        ],
+        "offset": 0.0
+       }
+      }
+     ]
+    }
+   }
+  },
+  "minecraft:the_nether": {
+   "type": "minecraft:the_nether",
+   "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:nether",
+    "biome_source": {
+     "type": "minecraft:multi_noise",
+     "preset": "minecraft:nether"
+    }
+   }
+  },
+  "minecraft:the_end": {
+   "type": "minecraft:the_end",
+   "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:end",
+    "biome_source": {
+     "type": "minecraft:the_end"
+    }
+   }
+  }
+ }
+}

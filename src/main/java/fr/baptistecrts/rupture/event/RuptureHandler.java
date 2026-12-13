@@ -120,6 +120,7 @@ public final class RuptureHandler {
             }
         } else if (from == Phase.WAVE) {
             for (ServerPlayer p : players) {
+                if (p.isAlive() && isSheltered(level, p)) fr.baptistecrts.rupture.tutorial.TutorialManager.flag(p, "wave");
                 title(p, "La vague est passée", ChatFormatting.GREEN, "Des fragments ardents sont tombés... et les vermines approchent.", ChatFormatting.YELLOW, 60);
             }
             if (Config.METEORS.get()) {
@@ -228,7 +229,8 @@ public final class RuptureHandler {
             if (!big) count = Math.max(2, count / 2);
             int spawned = 0;
             for (int i = 0; i < count; i++) {
-                EntityType<VerminEntity> type = (i % 5 == 4) ? ModEntities.BROYEUR.get() : ModEntities.RAMPANT.get();
+                EntityType<? extends VerminEntity> type = (i % 5 == 4) ? ModEntities.BROYEUR.get()
+                        : (i % 3 == 2 ? ModEntities.CRACHEUR.get() : ModEntities.RAMPANT.get());
                 double a = level.random.nextDouble() * Math.PI * 2;
                 double dist = core.radius() + 10 + level.random.nextInt(10);
                 int x = (int) Math.floor(cp.getX() + Math.cos(a) * dist);

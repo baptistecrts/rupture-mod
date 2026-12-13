@@ -2,6 +2,7 @@ package fr.baptistecrts.rupture.client;
 
 import com.mojang.blaze3d.platform.InputConstants;
 import fr.baptistecrts.rupture.RuptureMod;
+import fr.baptistecrts.rupture.client.model.*;
 import fr.baptistecrts.rupture.menu.FabricatorMenu;
 import fr.baptistecrts.rupture.menu.SmelterMenu;
 import fr.baptistecrts.rupture.registry.ModBlockEntities;
@@ -38,10 +39,21 @@ public final class ClientSetup {
 
     @SubscribeEvent
     public static void onRenderers(EntityRenderersEvent.RegisterRenderers event) {
-        event.registerEntityRenderer(ModEntities.RAMPANT.get(), ctx -> new VerminRenderer(ctx, "rampant", 0.8F));
-        event.registerEntityRenderer(ModEntities.BROYEUR.get(), ctx -> new VerminRenderer(ctx, "broyeur", 1.6F));
+        event.registerEntityRenderer(ModEntities.RAMPANT.get(), ctx -> new ModMobRenderer<>(ctx, new RampantModel<>(ctx.bakeLayer(RampantModel.LAYER)), "rampant", 1.0F, 0.6F));
+        event.registerEntityRenderer(ModEntities.CRACHEUR.get(), ctx -> new ModMobRenderer<>(ctx, new CracheurModel<>(ctx.bakeLayer(CracheurModel.LAYER)), "cracheur", 1.0F, 0.6F));
+        event.registerEntityRenderer(ModEntities.BROYEUR.get(), ctx -> new ModMobRenderer<>(ctx, new BroyeurModel<>(ctx.bakeLayer(BroyeurModel.LAYER)), "broyeur", 1.3F, 1.4F));
+        event.registerEntityRenderer(ModEntities.GLISSEUR.get(), ctx -> new ModMobRenderer<>(ctx, new GlisseurModel<>(ctx.bakeLayer(GlisseurModel.LAYER)), "glisseur", 1.0F, 0.6F));
+        event.registerEntityRenderer(ModEntities.ACID_SPIT.get(), ThrownItemRenderer::new);
         event.registerEntityRenderer(ModEntities.GRENADE.get(), ThrownItemRenderer::new);
         event.registerBlockEntityRenderer(ModBlockEntities.CONVEYOR.get(), ConveyorRenderer::new);
+    }
+
+    @SubscribeEvent
+    public static void onLayers(EntityRenderersEvent.RegisterLayerDefinitions event) {
+        event.registerLayerDefinition(RampantModel.LAYER, RampantModel::createBodyLayer);
+        event.registerLayerDefinition(CracheurModel.LAYER, CracheurModel::createBodyLayer);
+        event.registerLayerDefinition(BroyeurModel.LAYER, BroyeurModel::createBodyLayer);
+        event.registerLayerDefinition(GlisseurModel.LAYER, GlisseurModel::createBodyLayer);
     }
 
     @SubscribeEvent
@@ -52,5 +64,6 @@ public final class ClientSetup {
     @SubscribeEvent
     public static void onOverlays(RegisterGuiOverlaysEvent event) {
         event.registerAboveAll("rupture_meter", new RuptureHud());
+        event.registerAboveAll("rupture_tutorial", new TutorialHud());
     }
 }

@@ -24,6 +24,7 @@ public class RuptureMod {
         ModTabs.TABS.register(bus);
         bus.addListener(ModEntities::onAttributes);
         bus.addListener(ModEntities::onSpawnPlacements);
+        fr.baptistecrts.rupture.network.ModNetwork.register();
         ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON, Config.SPEC);
     }
 }

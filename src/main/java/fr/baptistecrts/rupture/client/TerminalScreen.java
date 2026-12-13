@@ -20,7 +20,7 @@ public class TerminalScreen extends AbstractContainerScreen<TerminalMenu> {
     public TerminalScreen(TerminalMenu menu, Inventory inv, Component title) {
         super(menu, inv, title);
         this.imageWidth = 256;
-        this.imageHeight = 190;
+        this.imageHeight = 218;
     }
 
     @Override
@@ -36,7 +36,7 @@ public class TerminalScreen extends AbstractContainerScreen<TerminalMenu> {
                 refresh();
             }).bounds(leftPos + 8 + i * tw, topPos + 20, tw - 2, 18).build());
         }
-        for (int i = 0; i < 4; i++) {
+        for (int i = 0; i < 5; i++) {
             final int offer = i;
             Button b = Button.builder(Component.literal("Acheter"), btn -> {
                 if (minecraft != null && minecraft.gameMode != null) {

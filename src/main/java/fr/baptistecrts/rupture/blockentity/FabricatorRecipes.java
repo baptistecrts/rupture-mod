@@ -44,6 +44,8 @@ public final class FabricatorRecipes {
             r.add(new Recipe(() -> Items.GUNPOWDER, 2, () -> ModItems.PLAQUE_METAL.get(), 1, () -> new ItemStack(ModItems.GRENADE.get(), 2), 80));
             r.add(new Recipe(() -> ModItems.CIRCUIT.get(), 2, () -> ModItems.ALLIAGE_HELIONITE.get(), 1, () -> new ItemStack(ModItems.CORE_MODULE.get()), 300));
             r.add(new Recipe(() -> ModItems.CHITINE.get(), 3, () -> Items.GLOW_BERRIES, 4, () -> new ItemStack(ModItems.MEDPACK.get()), 200));
+            r.add(new Recipe(() -> ModItems.FIL_CUIVRE.get(), 2, () -> ModItems.CRISTAL_HELIONITE.get(), 1, () -> new ItemStack(ModItems.ENERGY_CELL.get(), 4), 80));
+            r.add(new Recipe(() -> ModItems.GLANDE_ACIDE.get(), 2, () -> ModItems.PLAQUE_METAL.get(), 1, () -> new ItemStack(ModItems.GRENADE.get(), 3), 80));
             recipes = r;
         }
         return recipes;

@@ -93,6 +93,7 @@ public class TerminalMenu extends AbstractContainerMenu {
             sp.displayClientMessage(Component.literal("Pas assez de points de données").withStyle(ChatFormatting.RED), true);
             return false;
         }
+        fr.baptistecrts.rupture.tutorial.TutorialManager.flag(sp, "bought");
         ItemStack stack = offer.stack().get();
         if (!sp.getInventory().add(stack.copy())) sp.drop(stack.copy(), false);
         sp.level().playSound(null, sp.blockPosition(), SoundEvents.VILLAGER_YES, SoundSource.PLAYERS, 0.6f, 0.8f);

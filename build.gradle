@@ -19,7 +19,12 @@ minecraft {
     runs {
         client {
             workingDirectory project.file('run')
-            property 'forge.logging.console.level', 'debug'
+            property 'forge.logging.console.level', 'info'
+            if (project.hasProperty('autotest')) {
+                property 'rupture.autotest', 'true'
+                property 'fml.earlyprogresswindow', 'false'
+                args '--quickPlaySingleplayer', 'autotest', '--width', '1280', '--height', '720'
+            }
             mods { "${mod_id}" { source sourceSets.main } }
         }
         server {

@@ -1,0 +1,122 @@
+{
+ "has_precipitation": true,
+ "temperature": 0.9,
+ "downfall": 0.3,
+ "effects": {
+  "sky_color": 15242330,
+  "fog_color": 15773818,
+  "water_color": 4173468,
+  "water_fog_color": 4173468,
+  "grass_color": 12611640,
+  "foliage_color": 12081706,
+  "mood_sound": {
+   "sound": "minecraft:ambient.cave",
+   "tick_delay": 6000,
+   "block_search_extent": 8,
+   "offset": 2.0
+  },
+  "particle": {
+   "options": {
+    "type": "minecraft:white_ash"
+   },
+   "probability": 0.004
+  }
+ },
+ "spawners": {
+  "monster": [
+   {
+    "type": "rupture:rampant",
+    "weight": 60,
+    "minCount": 1,
+    "maxCount": 3
+   },
+   {
+    "type": "rupture:cracheur",
+    "weight": 25,
+    "minCount": 1,
+    "maxCount": 2
+   },
+   {
+    "type": "rupture:broyeur",
+    "weight": 6,
+    "minCount": 1,
+    "maxCount": 1
+   }
+  ],
+  "creature": [
+   {
+    "type": "rupture:glisseur",
+    "weight": 12,
+    "minCount": 2,
+    "maxCount": 4
+   }
+  ],
+  "ambient": [],
+  "axolotls": [],
+  "underground_water_creature": [],
+  "water_creature": [],
+  "water_ambient": [],
+  "misc": []
+ },
+ "spawn_costs": {},
+ "carvers": {
+  "air": [
+   "minecraft:cave",
+   "minecraft:cave_extra_underground",
+   "minecraft:canyon"
+  ]
+ },
+ "features": [
+  [],
+  [
+   "minecraft:lake_lava_underground"
+  ],
+  [
+   "minecraft:amethyst_geode"
+  ],
+  [],
+  [],
+  [],
+  [
+   "minecraft:ore_dirt",
+   "minecraft:ore_gravel",
+   "minecraft:ore_granite_upper",
+   "minecraft:ore_diorite_upper",
+   "minecraft:ore_andesite_upper",
+   "minecraft:ore_tuff",
+   "minecraft:ore_coal_upper",
+   "minecraft:ore_coal_lower",
+   "minecraft:ore_iron_upper",
+   "minecraft:ore_iron_middle",
+   "minecraft:ore_iron_small",
+   "minecraft:ore_gold",
+   "minecraft:ore_gold_lower",
+   "minecraft:ore_redstone",
+   "minecraft:ore_redstone_lower",
+   "minecraft:ore_diamond",
+   "minecraft:ore_diamond_large",
+   "minecraft:ore_diamond_buried",
+   "minecraft:ore_lapis",
+   "minecraft:ore_lapis_buried",
+   "minecraft:ore_copper"
+  ],
+  [
+   "rupture:cave_cristal_alien",
+   "rupture:cave_champignon_lumineux"
+  ],
+  [
+   "minecraft:spring_water",
+   "minecraft:spring_lava"
+  ],
+  [
+   "minecraft:trees_savanna",
+   "minecraft:patch_grass_plain",
+   "rupture:patch_herbe_rouille_dense",
+   "rupture:patch_fougere_alien",
+   "rupture:patch_buisson_hydra"
+  ],
+  [
+   "minecraft:freeze_top_layer"
+  ]
+ ]
+}

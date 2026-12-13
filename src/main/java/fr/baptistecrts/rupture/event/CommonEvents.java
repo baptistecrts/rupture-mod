@@ -48,23 +48,14 @@ public final class CommonEvents {
             book.getOrCreateTag().putString("patchouli:book", "rupture:guide");
             give(p, book);
         }
-        give(p, new ItemStack(ModItems.BASE_CORE.get()));
-        give(p, new ItemStack(ModItems.MINING_LASER.get()));
-        give(p, new ItemStack(ModItems.MEDPACK.get()));
-        give(p, new ItemStack(ModItems.EXTRACTOR.get(), 2));
-        give(p, new ItemStack(ModItems.GENERATOR.get()));
-        give(p, new ItemStack(ModItems.CONVEYOR.get(), 8));
-        give(p, new ItemStack(Items.BREAD, 8));
-        give(p, new ItemStack(Items.TORCH, 16));
+        give(p, new ItemStack(Items.BREAD, 4));
         Item water = ForgeRegistries.ITEMS.getValue(new ResourceLocation("toughasnails", "purified_water_bottle"));
         if (water != null && water != Items.AIR) give(p, new ItemStack(water, 3));
 
         p.sendSystemMessage(Component.literal("[Commandement] ").withStyle(ChatFormatting.GOLD)
                 .append(Component.literal("Condamné " + p.getName().getString() + ", bienvenue sur Hélion-4. Ta peine : produire pour les corporations.").withStyle(ChatFormatting.WHITE)));
         p.sendSystemMessage(Component.literal("[Commandement] ").withStyle(ChatFormatting.GOLD)
-                .append(Component.literal("1) Pose ton NOYAU DE BASE près de gisements.  2) Lis le Manuel du Condamné (clic droit).").withStyle(ChatFormatting.WHITE)));
-        p.sendSystemMessage(Component.literal("[Commandement] ").withStyle(ChatFormatting.GOLD)
-                .append(Component.literal("La jauge en haut à droite indique la prochaine Rupture stellaire. Sois dans ta base quand elle frappe.").withStyle(ChatFormatting.RED)));
+                .append(Component.literal("Ton transport s'est écrasé. Suis les objectifs à gauche de l'écran.").withStyle(ChatFormatting.WHITE)));
     }
 
     private static void give(ServerPlayer p, ItemStack s) {

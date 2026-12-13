@@ -34,6 +34,7 @@ public class GraceItem extends TooltipItem {
         ItemStack stack = player.getItemInHand(hand);
         if (level instanceof ServerLevel sl) {
             CorpData.get(sl.getServer()).setGraced();
+            if (player instanceof ServerPlayer spl) fr.baptistecrts.rupture.tutorial.TutorialManager.flag(spl, "graced");
             for (ServerPlayer p : sl.getServer().getPlayerList().getPlayers()) {
                 p.connection.send(new ClientboundSetTitlesAnimationPacket(20, 140, 40));
                 p.connection.send(new ClientboundSetSubtitleTextPacket(Component.literal("Les corporations te rendent ta liberté.").withStyle(ChatFormatting.GRAY)));

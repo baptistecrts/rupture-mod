@@ -1,8 +1,334 @@
 {
-  "parent": "minecraft:block/orientable",
-  "textures": {
-    "top": "rupture:block/dispatcher_top",
-    "front": "rupture:block/dispatcher_front_2",
-    "side": "rupture:block/dispatcher_side_2"
+ "parent": "minecraft:block/block",
+ "textures": {
+  "side": "rupture:block/dispatcher_side_2",
+  "front": "rupture:block/dispatcher_front_2",
+  "top": "rupture:block/dispatcher_top",
+  "atlas": "rupture:block/machine_atlas",
+  "particle": "rupture:block/dispatcher_side_2"
+ },
+ "elements": [
+  {
+   "from": [
+    0,
+    0,
+    0
+   ],
+   "to": [
+    16,
+    5,
+    16
+   ],
+   "faces": {
+    "north": {
+     "texture": "#front",
+     "uv": [
+      0,
+      11,
+      16,
+      16
+     ]
+    },
+    "south": {
+     "texture": "#side",
+     "uv": [
+      0,
+      11,
+      16,
+      16
+     ]
+    },
+    "east": {
+     "texture": "#side",
+     "uv": [
+      0,
+      11,
+      16,
+      16
+     ]
+    },
+    "west": {
+     "texture": "#side",
+     "uv": [
+      0,
+      11,
+      16,
+      16
+     ]
+    },
+    "up": {
+     "texture": "#atlas",
+     "uv": [
+      12,
+      8,
+      16,
+      12
+     ]
+    },
+    "down": {
+     "texture": "#atlas",
+     "uv": [
+      0,
+      0,
+      4,
+      4
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    3,
+    5,
+    3
+   ],
+   "to": [
+    13,
+    15,
+    13
+   ],
+   "faces": {
+    "north": {
+     "texture": "#front",
+     "uv": [
+      3,
+      1,
+      13,
+      11
+     ]
+    },
+    "south": {
+     "texture": "#side",
+     "uv": [
+      3,
+      1,
+      13,
+      11
+     ]
+    },
+    "east": {
+     "texture": "#side",
+     "uv": [
+      3,
+      1,
+      13,
+      11
+     ]
+    },
+    "west": {
+     "texture": "#side",
+     "uv": [
+      3,
+      1,
+      13,
+      11
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    2,
+    15,
+    2
+   ],
+   "to": [
+    14,
+    16,
+    14
+   ],
+   "faces": {
+    "up": {
+     "texture": "#top",
+     "uv": [
+      2,
+      2,
+      14,
+      14
+     ]
+    },
+    "north": {
+     "texture": "#atlas",
+     "uv": [
+      0,
+      0,
+      4,
+      4
+     ]
+    },
+    "south": {
+     "texture": "#atlas",
+     "uv": [
+      0,
+      0,
+      4,
+      4
+     ]
+    },
+    "east": {
+     "texture": "#atlas",
+     "uv": [
+      0,
+      0,
+      4,
+      4
+     ]
+    },
+    "west": {
+     "texture": "#atlas",
+     "uv": [
+      0,
+      0,
+      4,
+      4
+     ]
+    },
+    "down": {
+     "texture": "#atlas",
+     "uv": [
+      0,
+      0,
+      4,
+      4
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    0,
+    5,
+    6
+   ],
+   "to": [
+    2,
+    14,
+    10
+   ],
+   "faces": {
+    "north": {
+     "texture": "#atlas",
+     "uv": [
+      0,
+      8,
+      4,
+      12
+     ]
+    },
+    "south": {
+     "texture": "#atlas",
+     "uv": [
+      0,
+      8,
+      4,
+      12
+     ]
+    },
+    "east": {
+     "texture": "#atlas",
+     "uv": [
+      0,
+      8,
+      4,
+      12
+     ]
+    },
+    "west": {
+     "texture": "#atlas",
+     "uv": [
+      0,
+      8,
+      4,
+      12
+     ]
+    },
+    "up": {
+     "texture": "#atlas",
+     "uv": [
+      0,
+      8,
+      4,
+      12
+     ]
+    },
+    "down": {
+     "texture": "#atlas",
+     "uv": [
+      0,
+      8,
+      4,
+      12
+     ]
+    }
+   }
+  },
+  {
+   "from": [
+    14,
+    5,
+    6
+   ],
+   "to": [
+    16,
+    14,
+    10
+   ],
+   "faces": {
+    "north": {
+     "texture": "#atlas",
+     "uv": [
+      0,
+      8,
+      4,
+      12
+     ]
+    },
+    "south": {
+     "texture": "#atlas",
+     "uv": [
+      0,
+      8,
+      4,
+      12
+     ]
+    },
+    "east": {
+     "texture": "#atlas",
+     "uv": [
+      0,
+      8,
+      4,
+      12
+     ]
+    },
+    "west": {
+     "texture": "#atlas",
+     "uv": [
+      0,
+      8,
+      4,
+      12
+     ]
+    },
+    "up": {
+     "texture": "#atlas",
+     "uv": [
+      0,
+      8,
+      4,
+      12
+     ]
+    },
+    "down": {
+     "texture": "#atlas",
+     "uv": [
+      0,
+      8,
+      4,
+      12
+     ]
+    }
+   }
   }
+ ]
 }

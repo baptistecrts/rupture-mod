@@ -6,6 +6,20 @@
       "entries": [
         {
           "type": "minecraft:loot_table",
+          "name": "rupture:sub/armes",
+          "weight": 6
+        },
+        {
+          "type": "minecraft:empty",
+          "weight": 4
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
           "name": "rupture:sub/equipement",
           "weight": 1
         }

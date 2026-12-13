@@ -24,6 +24,7 @@ public final class ClientEvents {
         Minecraft mc = Minecraft.getInstance();
         LocalPlayer p = mc.player;
         if (cooldown > 0) cooldown--;
+        ClientTutorial.tick();
         while (ClientSetup.DASH.consumeClick()) {
             if (p == null || cooldown > 0 || p.isSpectator() || p.getAbilities().flying || p.getFoodData().getFoodLevel() <= 6) continue;
             float fwd = p.input.forwardImpulse, side = p.input.leftImpulse;

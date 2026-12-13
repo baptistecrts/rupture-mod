@@ -38,6 +38,31 @@
           "type": "minecraft:item",
           "name": "rupture:mining_laser_mk2",
           "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "rupture:energy_cell",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 4,
+                "max": 10
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "rupture:pulse_rifle",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "rupture:scatter_gun",
+          "weight": 1
         }
       ]
     }

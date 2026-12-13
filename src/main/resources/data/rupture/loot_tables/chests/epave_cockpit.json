@@ -16,12 +16,12 @@
       "entries": [
         {
           "type": "minecraft:loot_table",
-          "name": "rupture:sub/tresor",
-          "weight": 7
+          "name": "rupture:sub/armes",
+          "weight": 8
         },
         {
           "type": "minecraft:empty",
-          "weight": 3
+          "weight": 2
         }
       ]
     },

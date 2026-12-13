@@ -30,9 +30,10 @@ public final class Offers {
                     new Offer(2, 60, () -> new ItemStack(Items.GOLDEN_APPLE, 3)),
                     new Offer(3, 300, () -> new ItemStack(Items.TOTEM_OF_UNDYING, 1)));
             case ORBIS -> List.of(
+                    new Offer(0, 10, () -> new ItemStack(ModItems.ENERGY_CELL.get(), 16)),
                     new Offer(0, 15, () -> new ItemStack(ModItems.GRENADE.get(), 4)),
-                    new Offer(1, 120, () -> new ItemStack(ModItems.TURRET.get(), 1)),
-                    new Offer(2, 60, () -> new ItemStack(ModItems.GRENADE.get(), 16)),
+                    new Offer(1, 60, () -> new ItemStack(ModItems.PULSE_RIFLE.get(), 1)),
+                    new Offer(2, 120, () -> new ItemStack(ModItems.SCATTER_GUN.get(), 1)),
                     new Offer(3, 2000, () -> new ItemStack(ModItems.ORDRE_DE_GRACE.get(), 1)));
         };
     }

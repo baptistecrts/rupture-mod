@@ -19,30 +19,40 @@ public final class ModBlocks {
         return BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(3.0F, 6.0F).sound(SoundType.METAL).requiresCorrectToolForDrops();
     }
 
+    private static BlockBehaviour.Properties model3d() {
+        return machine().noOcclusion();
+    }
+
+    private static BlockBehaviour.Properties plant(MapColor color, int light, boolean replaceable) {
+        BlockBehaviour.Properties p = BlockBehaviour.Properties.of().mapColor(color).noCollission().instabreak().sound(SoundType.GRASS)
+                .offsetType(BlockBehaviour.OffsetType.XZ).pushReaction(net.minecraft.world.level.material.PushReaction.DESTROY).lightLevel(s -> light);
+        return replaceable ? p.replaceable() : p;
+    }
+
     private static BlockBehaviour.Properties deposit(MapColor color, int light) {
         return BlockBehaviour.Properties.of().mapColor(color).strength(3.5F, 8.0F).sound(SoundType.DEEPSLATE).requiresCorrectToolForDrops().lightLevel(s -> light);
     }
 
     public static final RegistryObject<Block> BASE_CORE = BLOCKS.register("base_core",
-            () -> new BaseCoreBlock(machine().strength(5.0F, 1200.0F).lightLevel(s -> 12)));
-    public static final RegistryObject<Block> EXTRACTOR = BLOCKS.register("extractor", () -> new ExtractorBlock(machine(), 1));
-    public static final RegistryObject<Block> EXTRACTOR_MK2 = BLOCKS.register("extractor_mk2", () -> new ExtractorBlock(machine(), 2));
+            () -> new BaseCoreBlock(model3d().strength(5.0F, 1200.0F).lightLevel(s -> 12)));
+    public static final RegistryObject<Block> EXTRACTOR = BLOCKS.register("extractor", () -> new ExtractorBlock(model3d(), 1));
+    public static final RegistryObject<Block> EXTRACTOR_MK2 = BLOCKS.register("extractor_mk2", () -> new ExtractorBlock(model3d(), 2));
     public static final RegistryObject<Block> CONVEYOR = BLOCKS.register("conveyor",
             () -> new ConveyorBlock(BlockBehaviour.Properties.of().mapColor(MapColor.METAL).strength(1.5F).sound(SoundType.METAL).noOcclusion()));
     public static final RegistryObject<Block> SMELTER = BLOCKS.register("smelter",
-            () -> new ProcessingBlock<>(machine().lightLevel(s -> 6), ModBlockEntities.SMELTER, SmelterBlockEntity::new));
+            () -> new ProcessingBlock<>(model3d().lightLevel(s -> 6), ModBlockEntities.SMELTER, SmelterBlockEntity::new));
     public static final RegistryObject<Block> FABRICATOR = BLOCKS.register("fabricator",
-            () -> new ProcessingBlock<>(machine(), ModBlockEntities.FABRICATOR, FabricatorBlockEntity::new));
+            () -> new ProcessingBlock<>(model3d(), ModBlockEntities.FABRICATOR, FabricatorBlockEntity::new));
     public static final RegistryObject<Block> GENERATOR = BLOCKS.register("generator",
-            () -> new SimpleMachineBlock<>(machine(), ModBlockEntities.GENERATOR, GeneratorBlockEntity::new));
+            () -> new SimpleMachineBlock<>(model3d(), ModBlockEntities.GENERATOR, GeneratorBlockEntity::new));
     public static final RegistryObject<Block> SOLAR_PANEL = BLOCKS.register("solar_panel",
-            () -> new SimpleMachineBlock<>(machine(), ModBlockEntities.SOLAR_PANEL, SolarPanelBlockEntity::new));
+            () -> new SimpleMachineBlock<>(model3d(), ModBlockEntities.SOLAR_PANEL, SolarPanelBlockEntity::new));
     public static final RegistryObject<Block> DISPATCHER = BLOCKS.register("dispatcher",
-            () -> new DispatcherBlock(machine(), ModBlockEntities.DISPATCHER, DispatcherBlockEntity::new));
+            () -> new DispatcherBlock(model3d(), ModBlockEntities.DISPATCHER, DispatcherBlockEntity::new));
     public static final RegistryObject<Block> TURRET = BLOCKS.register("turret",
-            () -> new SimpleMachineBlock<>(machine(), ModBlockEntities.TURRET, TurretBlockEntity::new));
+            () -> new SimpleMachineBlock<>(model3d(), ModBlockEntities.TURRET, TurretBlockEntity::new));
     public static final RegistryObject<Block> TERMINAL = BLOCKS.register("terminal",
-            () -> new TerminalBlock(machine().lightLevel(s -> 7)));
+            () -> new TerminalBlock(model3d().lightLevel(s -> 7)));
 
     public static final RegistryObject<Block> DEPOSIT_IRON = BLOCKS.register("deposit_iron",
             () -> new DepositBlock(deposit(MapColor.RAW_IRON, 0), () -> Items.RAW_IRON));
@@ -58,6 +68,17 @@ public final class ModBlocks {
                     .requiresCorrectToolForDrops().lightLevel(s -> 10)));
     public static final RegistryObject<Block> CHITIN_BLOCK = BLOCKS.register("chitin_block",
             () -> new Block(BlockBehaviour.Properties.of().mapColor(MapColor.TERRACOTTA_PURPLE).strength(1.2F, 3.0F).sound(SoundType.WART_BLOCK)));
+
+    public static final RegistryObject<Block> HERBE_ROUILLE = BLOCKS.register("herbe_rouille",
+            () -> new AlienPlantBlock(plant(MapColor.COLOR_ORANGE, 0, true), false));
+    public static final RegistryObject<Block> FOUGERE_ALIEN = BLOCKS.register("fougere_alien",
+            () -> new AlienPlantBlock(plant(MapColor.COLOR_PURPLE, 0, true), false));
+    public static final RegistryObject<Block> CHAMPIGNON_LUMINEUX = BLOCKS.register("champignon_lumineux",
+            () -> new AlienPlantBlock(plant(MapColor.COLOR_CYAN, 11, false), true));
+    public static final RegistryObject<Block> CRISTAL_ALIEN = BLOCKS.register("cristal_alien",
+            () -> new AlienPlantBlock(plant(MapColor.COLOR_LIGHT_BLUE, 9, false).sound(SoundType.AMETHYST_CLUSTER), true));
+    public static final RegistryObject<Block> BUISSON_HYDRA = BLOCKS.register("buisson_hydra",
+            () -> new AlienPlantBlock(plant(MapColor.COLOR_LIGHT_GREEN, 3, false), false));
 
     private ModBlocks() {}
 }

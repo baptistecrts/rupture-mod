@@ -29,10 +29,21 @@ public class VerminEntity extends Spider {
     @Nullable
     private BlockPos corePos;
     private final int coreDamage;
+    private final boolean climbs;
 
     public VerminEntity(EntityType<? extends Spider> type, Level level, int coreDamage) {
+        this(type, level, coreDamage, true);
+    }
+
+    public VerminEntity(EntityType<? extends Spider> type, Level level, int coreDamage, boolean climbs) {
         super(type, level);
         this.coreDamage = coreDamage;
+        this.climbs = climbs;
+    }
+
+    @Override
+    public boolean onClimbable() {
+        return climbs && super.onClimbable();
     }
 
     public static AttributeSupplier.Builder rampantAttributes() {

@@ -1,0 +1,13 @@
+{
+ "replace": false,
+ "values": [
+  "rupture:plaines_rouillees",
+  "rupture:foret_violette",
+  "rupture:desert_de_cendres",
+  "rupture:jungle_fongique",
+  "rupture:pics_de_soufre",
+  "rupture:toundra_cristalline",
+  "rupture:ocean_acide",
+  "rupture:cavernes_lumineuses"
+ ]
+}
