@@ -1,0 +1,27 @@
+{
+  "name": "Armes à énergie",
+  "icon": "rupture:pulse_rifle",
+  "category": "rupture:combat",
+  "sortnum": 1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Les armes à énergie tirent $(l)instantanément$() et utilisent des $(l)cellules d'énergie$().$(li)$(l)Fusil à impulsions$() : maintiens clic droit, tir automatique, 30 coups par cellule$(li)$(l)Disperseur$() : 8 plombs en cône, dévastateur de près, 6 coups par cellule"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Accroupi + clic droit$() : recharger. La barre sous l'arme montre les munitions."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "rupture:energy_cell",
+      "text": "Fabricateur : 2 fils de cuivre + 1 cristal d'hélionite → 4 cellules. Aussi au terminal (Orbis) et dans les armureries.",
+      "title": "Cellule d'énergie"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Où trouver les armes ?$()$(li)terminal : Orbis Défense niveau 1 (fusil) et 2 (disperseur)$(li)armurerie des $(l)bunkers$()$(li)cockpit des $(l)épaves$()"
+    }
+  ]
+}

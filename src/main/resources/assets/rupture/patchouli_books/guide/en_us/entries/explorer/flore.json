@@ -1,0 +1,27 @@
+{
+  "name": "Flore et nourriture",
+  "icon": "rupture:buisson_hydra",
+  "category": "rupture:explorer",
+  "sortnum": 1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "rupture:buisson_hydra",
+      "text": "Casse-le pour récolter des $(l)baies d'hydra$() (nourriture, elles attirent et font se reproduire les glisseurs).",
+      "title": "Buisson d'hydra"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "rupture:cristal_alien",
+      "text": "Pousse sur la roche et dans les cavernes. 30 % de chance de donner un $(l)cristal d'hélionite$().",
+      "title": "Cristal alien"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "rupture:viande_alien_grillee",
+      "text": "Les $(l)glisseurs$() sont des herbivores paisibles. Leur viande crue se fait cuire au four ou au feu de camp.",
+      "title": "Viande de glisseur"
+    }
+  ]
+}

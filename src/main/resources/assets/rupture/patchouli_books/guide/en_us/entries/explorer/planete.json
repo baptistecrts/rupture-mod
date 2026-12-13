@@ -1,0 +1,17 @@
+{
+  "name": "La planète Hélion-4",
+  "icon": "minecraft:filled_map",
+  "category": "rupture:explorer",
+  "sortnum": 0,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Hélion-4 a ses propres biomes :$(li)$(6)Plaines rouillées$() : herbe orange, ciel cuivré$(li)$(5)Forêt violette$() : fougères et spores$(li)$(4)Désert de cendres$() : brûlant, lacs de lave$(li)$(3)Jungle fongique$() : champignons géants"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(e)Pics de soufre$() : montagnes de cristaux$(li)$(b)Toundra cristalline$() : glacée$(li)$(a)Océan acide$() et $(l)cavernes lumineuses$()"
+    }
+  ]
+}

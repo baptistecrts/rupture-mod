@@ -2,7 +2,7 @@
   "name": "Grenades, medpack, esquive",
   "icon": "rupture:medpack",
   "category": "rupture:combat",
-  "sortnum": 1,
+  "sortnum": 2,
   "read_by_default": true,
   "pages": [
     {

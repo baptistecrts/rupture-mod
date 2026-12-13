@@ -15,11 +15,19 @@
     },
     {
       "type": "patchouli:text",
+      "text": "Ton transport pénitentiaire s'est $(4)écrasé$(). Tu te réveilles dans sa baie cryogénique.$(br2)Les $(l)objectifs à gauche de l'écran$() te guident étape par étape, comme un tutoriel. Chaque objectif accompli donne une récompense."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "/tutoriel passer : sauter une étape$(br)/tutoriel masquer : cacher le panneau"
+    },
+    {
+      "type": "patchouli:text",
       "text": "Trois dangers :$(li)la $(4)Rupture stellaire$() : l'étoile brûle régulièrement toute la surface$(li)les $(5)vermines$() : des insectes aliens qui attaquent ta base$(li)la soif et la température"
     },
     {
       "type": "patchouli:text",
-      "text": "Tu commences avec un $(l)noyau de base$(), un $(l)laser de minage$(), un $(l)medpack$(), 2 extracteurs, un générateur et des convoyeurs."
+      "text": "Dans la $(l)soute$() du vaisseau : le noyau de base, le laser de minage, un medpack, des extracteurs, un générateur, des convoyeurs et des vivres."
     }
   ]
 }

@@ -7,11 +7,11 @@
   "pages": [
     {
       "type": "patchouli:text",
-      "text": "$(l)1. S'installer$()$(li)trouver des gisements de fer et de charbon proches$(li)poser le noyau de base au milieu$(li)extracteur sur le charbon → générateur$(li)extracteur sur le fer$(br2)$(l)2. Survivre à la première Rupture$()"
+      "text": "$(l)0. Le crash$()$(li)sortir de la baie cryogénique$(li)vider les caisses de la soute$(br2)$(l)1. S'installer$()$(li)des gisements t'attendent autour de l'épave$(li)poser le noyau de base au milieu"
     },
     {
       "type": "patchouli:text",
-      "text": "$(li)être dans le cercle du noyau quand la jauge est pleine"
+      "text": "$(li)extracteur sur le charbon → générateur$(li)extracteur sur le fer$(br2)$(l)2. Survivre à la première Rupture$()$(li)être dans le cercle du noyau quand la jauge est pleine"
     },
     {
       "type": "patchouli:text",

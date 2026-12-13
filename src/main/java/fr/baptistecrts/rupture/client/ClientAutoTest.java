@@ -35,7 +35,9 @@ public final class ClientAutoTest {
         Minecraft mc = Minecraft.getInstance();
         if (mc.level == null || mc.player == null) return;
         ticks++;
+        if (ticks % 50 == 0) RuptureMod.LOGGER.info("AutoTest tick {} fps {}", ticks, mc.getFps());
         switch (ticks) {
+            case 60 -> shot(mc, "0_premiere_image");
             case 120 -> ClientTutorial.newTicks = 160;
             case 220 -> shot(mc, "1_reveil_vaisseau");
             case 240 -> {
