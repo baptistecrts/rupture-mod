@@ -17,6 +17,7 @@ import net.minecraftforge.fml.common.Mod;
 public final class ClientAutoTest {
     private static final boolean ENABLED = Boolean.getBoolean("rupture.autotest");
     private static int ticks = 0;
+    private static int idle = 0;
 
     private ClientAutoTest() {}
 
@@ -33,7 +34,21 @@ public final class ClientAutoTest {
     public static void onTick(TickEvent.ClientTickEvent event) {
         if (!ENABLED || event.phase != TickEvent.Phase.END) return;
         Minecraft mc = Minecraft.getInstance();
-        if (mc.level == null || mc.player == null) return;
+        if (mc.level == null || mc.player == null) {
+            idle++;
+            if (idle % 100 == 0) RuptureMod.LOGGER.info("AutoTest attente {} écran {}", idle, mc.screen == null ? "aucun" : mc.screen.getClass().getName());
+            if (idle == 1200) shot(mc, "attente_ecran");
+            if (idle == 1300 && mc.screen != null) {
+                // Clique sur le bouton « continuer » d'un éventuel écran d'avertissement
+                for (var child : mc.screen.children()) {
+                    if (child instanceof net.minecraft.client.gui.components.Button b) {
+                        String t = b.getMessage().getString().toLowerCase();
+                        RuptureMod.LOGGER.info("AutoTest bouton : {}", t);
+                    }
+                }
+            }
+            return;
+        }
         ticks++;
         if (ticks % 50 == 0) RuptureMod.LOGGER.info("AutoTest tick {} fps {}", ticks, mc.getFps());
         switch (ticks) {
