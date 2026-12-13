@@ -1,0 +1,21 @@
+{
+  "name": "L'extracteur",
+  "icon": "rupture:extractor",
+  "category": "rupture:usine",
+  "sortnum": 1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Pose un $(l)extracteur directement sur un gisement$(). Il produit $(l)1 minerai toutes les 5 secondes$() (2 s pour le Mk2) en consommant de l'énergie du noyau."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Il pousse sa production vers l'avant (la flèche), puis les côtés : convoyeur, coffre ou machine.$(br2)Clic droit : récupérer son stock."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "rupture:extractor"
+    }
+  ]
+}

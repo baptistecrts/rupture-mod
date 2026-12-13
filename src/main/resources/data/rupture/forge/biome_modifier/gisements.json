@@ -1,0 +1,11 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": [
+    "rupture:deposit_iron",
+    "rupture:deposit_copper",
+    "rupture:deposit_coal",
+    "rupture:deposit_helionite"
+  ],
+  "step": "top_layer_modification"
+}

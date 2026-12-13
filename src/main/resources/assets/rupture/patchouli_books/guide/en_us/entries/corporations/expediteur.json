@@ -1,0 +1,22 @@
+{
+  "name": "L'expéditeur orbital",
+  "icon": "rupture:dispatcher",
+  "category": "rupture:corporations",
+  "sortnum": 1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "L'$(l)expéditeur orbital$() envoie la marchandise en orbite toutes les $(l)10 secondes$() (il consomme de l'énergie du noyau).$(li)$(l)accroupi + clic droit main vide$() : choisir la corporation (la couleur change)"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)clic droit main vide : voir ce qu'elle demande$(li)remplis-le à la main ou par convoyeur"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "rupture:dispatcher",
+      "text": "Il refuse ce que sa corporation ne veut pas."
+    }
+  ]
+}

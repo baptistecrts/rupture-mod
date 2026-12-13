@@ -1,0 +1,25 @@
+{
+  "name": "Le terminal",
+  "icon": "rupture:terminal",
+  "category": "rupture:corporations",
+  "sortnum": 2,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Le $(l)terminal de corporation$() permet de dépenser tes points. Choisis une corporation en haut, puis clique sur $(l)Acheter$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "On y trouve ce qui ne se fabrique pas : $(l)Extracteur Mk2$(), $(l)tourelles$(), $(l)laser Mk2$(), modules de noyau, medpacks, grenades..."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "rupture:terminal"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(6)L'Ordre de grâce$() : offre de niveau 3 chez Orbis Défense, pour 2000 points. L'utiliser purge la peine de tous les joueurs. C'est la $(l)fin du jeu$() !"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "forge:add_spawns",
+  "biomes": "#minecraft:is_overworld",
+  "spawners": [
+    {
+      "type": "rupture:rampant",
+      "weight": 35,
+      "minCount": 1,
+      "maxCount": 3
+    },
+    {
+      "type": "rupture:broyeur",
+      "weight": 4,
+      "minCount": 1,
+      "maxCount": 1
+    }
+  ]
+}

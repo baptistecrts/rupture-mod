@@ -1,0 +1,22 @@
+{
+  "name": "Les convoyeurs",
+  "icon": "rupture:conveyor",
+  "category": "rupture:usine",
+  "sortnum": 2,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Les $(l)convoyeurs$() transportent les objets. Ils avancent $(l)dans la direction où tu regardes$() quand tu les poses.$(li)ils ramassent les objets qu'on jette dessus"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)au bout, ils remplissent la machine ou le coffre devant eux$(li)ils ne marchent qu'à plat (fais monter avec un coffre + entonnoir)"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "rupture:conveyor",
+      "text": "8 convoyeurs par recette."
+    }
+  ]
+}

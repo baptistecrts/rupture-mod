@@ -1,0 +1,25 @@
+{
+  "name": "Ce que tu vois à l'écran",
+  "icon": "minecraft:spyglass",
+  "category": "rupture:bienvenue",
+  "sortnum": 1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)En haut à droite$() : la $(4)jauge de Rupture$(). Elle se remplit jusqu'à la prochaine vague de feu, avec le temps restant."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)JEI$() (à droite de l'inventaire) : survole un objet, touche $(l)R$() pour sa recette, $(l)U$() pour ses usages.$(br2)$(l)Jade$() : vise un bloc pour voir son nom."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Mini-carte$() en haut à gauche, $(l)M$() pour la grande carte.$(br2)$(l)Esquive$() : touche $(l)Alt gauche$() pour faire un bond rapide (recharge 1,5 s, impossible si tu as trop faim)."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "La commande $(l)/rupture$() donne le temps avant la prochaine vague, tes points et ta confiance auprès des corporations."
+    }
+  ]
+}

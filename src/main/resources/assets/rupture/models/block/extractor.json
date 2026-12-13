@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "rupture:block/extractor_top",
+    "front": "rupture:block/extractor_front",
+    "side": "rupture:block/extractor_side"
+  }
+}

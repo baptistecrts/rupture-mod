@@ -1,0 +1,55 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "rupture:extractor",
+          "weight": 4
+        },
+        {
+          "type": "minecraft:item",
+          "name": "rupture:conveyor",
+          "weight": 4,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 4,
+                "max": 12
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "rupture:solar_panel",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "rupture:smelter",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "rupture:fabricator",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "rupture:generator",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "rupture:dispatcher",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

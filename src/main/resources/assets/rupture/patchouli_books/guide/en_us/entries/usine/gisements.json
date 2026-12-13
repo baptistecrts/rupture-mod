@@ -1,0 +1,23 @@
+{
+  "name": "Les gisements",
+  "icon": "rupture:deposit_iron",
+  "category": "rupture:usine",
+  "sortnum": 0,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Les $(l)gisements$() sont des taches de minerai à la surface, avec des bordures lumineuses.$(li)$(l)fer$(), $(l)cuivre$(), $(l)charbon$() : assez courants$(li)$(3)hélionite$() (bleu, brille) : rare et précieux"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ils sont $(l)inépuisables$() : quand tu les mines à la pioche, ils donnent du minerai mais restent en place."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "rupture:deposit_helionite",
+      "text": "L'hélionite se fond en $(l)lingot d'hélionite$(), la ressource la plus demandée par les corporations.",
+      "title": "Hélionite"
+    }
+  ]
+}

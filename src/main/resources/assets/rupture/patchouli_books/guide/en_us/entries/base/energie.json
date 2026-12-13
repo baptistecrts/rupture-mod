@@ -1,0 +1,31 @@
+{
+  "name": "L'énergie",
+  "icon": "rupture:generator",
+  "category": "rupture:base",
+  "sortnum": 1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Le noyau stocke l'énergie. Les $(l)générateurs$() dans sa zone le remplissent, les $(l)machines$() dans sa zone le vident.$(br2)Pas de câbles : il suffit que tout soit dans le cercle."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Clic droit sur le noyau pour voir son niveau d'énergie."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "rupture:generator",
+      "text": "Brûle charbon, bois... Clic droit avec le combustible."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "rupture:solar_panel",
+      "text": "Produit le jour sans rien. Pendant la Rupture : surrégime x6 !"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Astuce :$() un $(l)extracteur sur un gisement de charbon$() relié par convoyeur à un générateur = énergie infinie et automatique.$(br2)Accroupi + clic droit sur un générateur pour récupérer son combustible."
+    }
+  ]
+}

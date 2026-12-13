@@ -1,0 +1,25 @@
+{
+  "name": "Grenades, medpack, esquive",
+  "icon": "rupture:medpack",
+  "category": "rupture:combat",
+  "sortnum": 1,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "rupture:grenade",
+      "text": "Clic droit pour lancer. Explose à l'impact sans casser les blocs.",
+      "title": "Grenade"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "rupture:medpack",
+      "text": "Soigne 6 cœurs + régénération. Ensuite il se $(l)recharge en tuant des ennemis$() (vermine : 20 %, autre monstre : 10 %).",
+      "title": "Medpack"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Esquive$() : touche $(l)Alt gauche$(). Un bond dans la direction où tu marches. Parfait pour éviter un Broyeur. Recharge 1,5 seconde."
+    }
+  ]
+}

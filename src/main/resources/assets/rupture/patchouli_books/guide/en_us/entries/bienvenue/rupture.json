@@ -1,0 +1,29 @@
+{
+  "name": "La Rupture stellaire",
+  "icon": "minecraft:fire_charge",
+  "category": "rupture:bienvenue",
+  "sortnum": 2,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Environ $(l)toutes les 30 minutes$(), l'étoile entre en éruption.$(br2)$(l)1 minute avant$() : alerte à l'écran, $(4)RUPTURE IMMINENTE$()."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Pendant la $(4)vague$() (environ 1 min 20), tout joueur à découvert prend feu et perd de la vie chaque seconde. La végétation brûle, l'herbe devient de la terre."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Tu es protégé si :$()$(li)tu es dans la $(l)zone d'un noyau de base$() (le cercle bleu)$(li)ou sous un $(l)toit opaque$(). $(4)Le verre ne protège pas.$()$(li)ou si tu as bu une potion de résistance au feu"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Les plantes et l'herbe dans la zone d'un noyau ne brûlent pas non plus."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Après la vague$() :$(li)des $(6)fragments ardents$() tombent près des joueurs (coordonnées dans le chat). Mine la $(l)roche ardente$() : elle donne des $(l)cristaux d'hélionite$() !$(li)une minute plus tard, un $(5)assaut de vermines$() fonce sur chaque noyau actif. Prépare tes défenses."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "rupture:block/base_core"
+    }
+  }
+}

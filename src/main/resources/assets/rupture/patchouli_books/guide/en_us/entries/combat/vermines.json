@@ -1,0 +1,31 @@
+{
+  "name": "Les vermines",
+  "icon": "rupture:chitine",
+  "category": "rupture:combat",
+  "sortnum": 2,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(5)Rampant$() : petit, rapide, grimpe aux murs. En groupe.$(br2)$(5)Broyeur$() : énorme, lent, blindé, frappe très fort et détruit vite un noyau."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Elles apparaissent la nuit, dans les $(l)nids$(), et lors des $(4)assauts$() : après chaque Rupture et certaines nuits, une horde fonce sur chaque noyau actif."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Elles lâchent de la $(l)chitine$() (Halcyon en achète, et elle sert aux kits de réparation).$(br2)$(l)Défendre ta base :$()$(li)des $(l)tourelles$() dans la zone du noyau (au terminal)$(li)des murs autour du noyau$(li)le laser et les grenades"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)des kits de réparation en réserve"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "rupture:turret",
+      "text": "Tire automatiquement sur les créatures hostiles à 16 blocs, avec l'énergie du noyau.",
+      "title": "Tourelle de défense"
+    }
+  ]
+}

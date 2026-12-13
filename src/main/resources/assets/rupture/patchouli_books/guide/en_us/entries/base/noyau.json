@@ -1,0 +1,37 @@
+{
+  "name": "Le noyau de base",
+  "icon": "rupture:base_core",
+  "category": "rupture:base",
+  "sortnum": 0,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Le $(l)noyau de base$() est le cœur de tout. Pose-le $(l)près de plusieurs gisements$().$(br2)Il crée une $(l)zone circulaire$() (20 blocs de rayon) :$(li)protection contre la Rupture"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)énergie pour toutes les machines dans la zone$(li)aucune machine ne fonctionne hors d'une zone$(br2)Clic droit sur le noyau : état, énergie et affichage du cercle."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(4)Les vermines visent le noyau.$() S'il tombe à 0 d'intégrité, il est $(4)hors service$() : plus de protection, plus d'énergie."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Kit de réparation$() : clic droit sur le noyau, +150 d'intégrité.$(br)$(l)Module d'extension$() : clic droit, le noyau monte de niveau (rayon +8, plus d'intégrité, plus de stockage d'énergie). Niveau 3 maximum."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "rupture:repair_kit",
+      "text": "Fabricateur : 4 chitines + 1 plaque de métal. Aussi au terminal (Halcyon).",
+      "title": "Kit de réparation"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "rupture:core_module",
+      "text": "Fabricateur : 2 circuits + 1 alliage d'hélionite. Aussi au terminal (Atlas).",
+      "title": "Module d'extension"
+    }
+  ]
+}

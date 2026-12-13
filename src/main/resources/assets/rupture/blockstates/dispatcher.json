@@ -1,0 +1,68 @@
+{
+  "variants": {
+    "corp=0,facing=north": {
+      "model": "rupture:block/dispatcher_0",
+      "y": 0
+    },
+    "corp=0,facing=east": {
+      "model": "rupture:block/dispatcher_0",
+      "y": 90
+    },
+    "corp=0,facing=south": {
+      "model": "rupture:block/dispatcher_0",
+      "y": 180
+    },
+    "corp=0,facing=west": {
+      "model": "rupture:block/dispatcher_0",
+      "y": 270
+    },
+    "corp=1,facing=north": {
+      "model": "rupture:block/dispatcher_1",
+      "y": 0
+    },
+    "corp=1,facing=east": {
+      "model": "rupture:block/dispatcher_1",
+      "y": 90
+    },
+    "corp=1,facing=south": {
+      "model": "rupture:block/dispatcher_1",
+      "y": 180
+    },
+    "corp=1,facing=west": {
+      "model": "rupture:block/dispatcher_1",
+      "y": 270
+    },
+    "corp=2,facing=north": {
+      "model": "rupture:block/dispatcher_2",
+      "y": 0
+    },
+    "corp=2,facing=east": {
+      "model": "rupture:block/dispatcher_2",
+      "y": 90
+    },
+    "corp=2,facing=south": {
+      "model": "rupture:block/dispatcher_2",
+      "y": 180
+    },
+    "corp=2,facing=west": {
+      "model": "rupture:block/dispatcher_2",
+      "y": 270
+    },
+    "corp=3,facing=north": {
+      "model": "rupture:block/dispatcher_3",
+      "y": 0
+    },
+    "corp=3,facing=east": {
+      "model": "rupture:block/dispatcher_3",
+      "y": 90
+    },
+    "corp=3,facing=south": {
+      "model": "rupture:block/dispatcher_3",
+      "y": 180
+    },
+    "corp=3,facing=west": {
+      "model": "rupture:block/dispatcher_3",
+      "y": 270
+    }
+  }
+}

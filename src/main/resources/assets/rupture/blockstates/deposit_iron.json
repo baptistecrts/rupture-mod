@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "rupture:block/deposit_iron"
+    }
+  }
+}

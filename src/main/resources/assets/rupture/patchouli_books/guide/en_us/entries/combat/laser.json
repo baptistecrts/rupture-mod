@@ -1,0 +1,23 @@
+{
+  "name": "Le laser de minage",
+  "icon": "rupture:mining_laser",
+  "category": "rupture:combat",
+  "sortnum": 0,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Maintiens $(l)clic droit$() : un rayon continu.$(li)il $(l)blesse et enflamme$() les créatures$(li)il $(l)mine$() les blocs tendres (terre, pierre...)$(li)sur un $(l)gisement$(), il récolte du minerai à distance"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(4)Il chauffe$() : la barre montre la chaleur. En surchauffe, attends qu'il refroidisse."
+    },
+    {
+      "type": "patchouli:spotlight",
+      "item": "rupture:mining_laser_mk2",
+      "text": "Plus de dégâts, plus de portée, chauffe moitié moins. Au terminal (Cuprum, niveau 3) ou dans les meilleurs coffres.",
+      "title": "Laser Mk2"
+    }
+  ]
+}

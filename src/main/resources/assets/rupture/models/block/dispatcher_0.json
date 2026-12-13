@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "rupture:block/dispatcher_top",
+    "front": "rupture:block/dispatcher_front_0",
+    "side": "rupture:block/dispatcher_side_0"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "rupture:block/machine_top",
+    "front": "rupture:block/fabricator_front",
+    "side": "rupture:block/machine_side"
+  }
+}

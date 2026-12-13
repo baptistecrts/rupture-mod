@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "rupture:grenade",
+          "weight": 5,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "rupture:repair_kit",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "rupture:medpack",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "rupture:core_module",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "rupture:mining_laser_mk2",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

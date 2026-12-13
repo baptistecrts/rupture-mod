@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All rights reserved"
+
+[[mods]]
+modId="rupture"
+version="1.0.0"
+displayName="Rupture Stellaire"
+authors="baptistecrts"
+description='''Survie et usine sur une planète hostile : noyau de base, extracteurs, convoyeurs, corporations, vermines et Rupture stellaire.'''
+
+[[dependencies.rupture]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.rupture]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.20.2)"
+    ordering="NONE"
+    side="BOTH"

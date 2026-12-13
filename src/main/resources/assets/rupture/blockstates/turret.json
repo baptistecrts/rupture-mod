@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "rupture:block/turret"
+    },
+    "facing=east": {
+      "model": "rupture:block/turret"
+    },
+    "facing=south": {
+      "model": "rupture:block/turret"
+    },
+    "facing=west": {
+      "model": "rupture:block/turret"
+    }
+  }
+}

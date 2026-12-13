@@ -1,0 +1,25 @@
+{
+  "name": "Progression complète",
+  "icon": "minecraft:writable_book",
+  "category": "rupture:objectifs",
+  "sortnum": 0,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)1. S'installer$()$(li)trouver des gisements de fer et de charbon proches$(li)poser le noyau de base au milieu$(li)extracteur sur le charbon → générateur$(li)extracteur sur le fer$(br2)$(l)2. Survivre à la première Rupture$()"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)être dans le cercle du noyau quand la jauge est pleine"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)3. Produire$()$(li)fonderie + fabricateur$(li)convoyeurs entre les machines$(li)expéditeur orbital et premiers points$(br2)$(l)4. Se défendre$()$(li)terminal : premières offres$(li)tourelles et murs$(li)kits de réparation"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)5. S'étendre$()$(li)hélionite (gisements bleus, fragments ardents)$(li)alliage d'hélionite$(li)modules de noyau$(li)Extracteur Mk2, laser Mk2$(br2)$(l)6. La liberté$()$(li)confiance 3 chez Orbis Défense$(li)2000 points$(li)$(6)Ordre de grâce$() !"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "Ta peine",
+  "icon": "minecraft:paper",
+  "category": "rupture:bienvenue",
+  "sortnum": 0,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Tu es un $(l)condamné$(). Les corporations t'ont largué sur $(l)Hélion-4$() pour exploiter la planète."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ton travail : bâtir une $(l)usine automatisée$(), expédier la production en orbite et gagner la confiance des corporations. Au bout du chemin : l'$(6)Ordre de grâce$(), ta liberté."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Trois dangers :$(li)la $(4)Rupture stellaire$() : l'étoile brûle régulièrement toute la surface$(li)les $(5)vermines$() : des insectes aliens qui attaquent ta base$(li)la soif et la température"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Tu commences avec un $(l)noyau de base$(), un $(l)laser de minage$(), un $(l)medpack$(), 2 extracteurs, un générateur et des convoyeurs."
+    }
+  ]
+}

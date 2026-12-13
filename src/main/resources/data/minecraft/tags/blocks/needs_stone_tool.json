@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "rupture:deposit_iron",
+    "rupture:deposit_copper",
+    "rupture:deposit_helionite"
+  ]
+}

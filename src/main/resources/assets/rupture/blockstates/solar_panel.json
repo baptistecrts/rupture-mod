@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "rupture:block/solar_panel"
+    },
+    "facing=east": {
+      "model": "rupture:block/solar_panel"
+    },
+    "facing=south": {
+      "model": "rupture:block/solar_panel"
+    },
+    "facing=west": {
+      "model": "rupture:block/solar_panel"
+    }
+  }
+}

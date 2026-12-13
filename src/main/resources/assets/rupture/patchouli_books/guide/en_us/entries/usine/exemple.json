@@ -1,0 +1,17 @@
+{
+  "name": "Ta première chaîne",
+  "icon": "minecraft:iron_ingot",
+  "category": "rupture:usine",
+  "sortnum": 4,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Exemple simple :$()$(li)extracteur sur un gisement de fer$(li)convoyeurs jusqu'à une fonderie$(li)la fonderie sort des lingots vers un fabricateur$(li)le fabricateur sort des plaques vers un expéditeur orbital"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Résultat : des points gagnés en continu, sans rien faire !"
+    }
+  ]
+}

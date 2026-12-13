@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "rupture:base_core",
+    "rupture:extractor",
+    "rupture:extractor_mk2",
+    "rupture:conveyor",
+    "rupture:smelter",
+    "rupture:fabricator",
+    "rupture:generator",
+    "rupture:solar_panel",
+    "rupture:dispatcher",
+    "rupture:turret",
+    "rupture:terminal",
+    "rupture:deposit_iron",
+    "rupture:deposit_copper",
+    "rupture:deposit_coal",
+    "rupture:deposit_helionite",
+    "rupture:burning_rock"
+  ]
+}

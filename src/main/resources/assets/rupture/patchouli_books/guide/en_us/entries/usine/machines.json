@@ -1,0 +1,33 @@
+{
+  "name": "Fonderie et fabricateur",
+  "icon": "rupture:smelter",
+  "category": "rupture:usine",
+  "sortnum": 3,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "La $(l)fonderie électrique$() fait tout ce que fait un four, deux fois plus vite, avec l'énergie du noyau.$(br2)Le $(l)fabricateur$() assemble des composants à partir de deux ingrédients."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Les deux renvoient leur production vers l'avant : enchaîne-les avec des convoyeurs !"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "rupture:smelter"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "rupture:fabricator"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(l)Recettes du fabricateur :$()$(li)2 lingots de fer → plaque de métal$(li)1 lingot de cuivre → 3 fils de cuivre$(li)plaque + 2 fils → circuit$(li)lingot d'hélionite + 2 plaques → alliage d'hélionite$(li)4 chitines + plaque → kit de réparation"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)2 poudres à canon + plaque → 2 grenades$(li)2 circuits + alliage → module d'extension$(li)3 chitines + 4 baies lumineuses → medpack$(br2)L'ordre des deux emplacements n'a pas d'importance."
+    }
+  ]
+}

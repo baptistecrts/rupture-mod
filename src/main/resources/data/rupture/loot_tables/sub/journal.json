@@ -1,0 +1,65 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{title:\"Journal du détenu 4471\",author:\"Détenu 4471\",pages:['{\"text\": \"Jour 1. Ils nous ont largués comme des sacs de gravats. La capsule a brûlé en entrant dans l\\'atmosphère. Trois survivants sur huit.\"}','{\"text\": \"Jour 6. L\\'étoile a pulsé. Le ciel est devenu blanc, puis tout ce qui était dehors a pris feu. Si tu lis ça : creuse, couvre-toi, et attends.\"}','{\"text\": \"Jour 9. Le gardien a dit que si on construit l\\'usine, on aura notre remise de peine. Je ne crois plus personne.\"}']}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{title:\"Rapport de l'avant-poste\",author:\"Dr. Ilse Varga\",pages:['{\"text\": \"Les relevés confirment : l\\'étoile de ce système entre en éruption à intervalles réguliers, environ toutes les trente minutes.\"}','{\"text\": \"Le rayonnement frappe la surface pendant une minute et demie. Tout ce qui voit le ciel brûle. Un toit opaque ou la zone d\\'un noyau de base suffit à s\\'abriter.\"}','{\"text\": \"Après chaque éruption, des fragments riches en minerai retombent au sol. Le Directeur veut qu\\'on les ramasse... pendant que nous restons dehors.\"}']}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{title:\"Note de l'opérateur radio\",author:\"Opérateur Kade\",pages:['{\"text\": \"La tour capte encore le relais orbital. Personne ne répond. Le vaisseau pénitentiaire s\\'est écrasé au nord, coupé en deux.\"}','{\"text\": \"Il paraît que le cockpit contient encore la combinaison du pilote. Ceux qui y sont allés ne sont pas revenus. Les cellules... ne sont plus vides.\"}']}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{title:\"Ordre de mission n°12\",author:\"Commandement\",pages:['{\"text\": \"Objectif : produire pour les corporations via les expéditeurs orbitaux. Celui qui gagne la confiance d\\'Orbis Défense obtiendra l\\'Ordre de grâce.\"}','{\"text\": \"Équipement fourni : aucun. Récupérez le matériel des expéditions précédentes. Bunkers, tours et avant-postes sont signalés sur vos cartes. Bonne chance.\"}']}"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "weight": 1,
+          "functions": [
+            {
+              "function": "minecraft:set_nbt",
+              "tag": "{title:\"Carnet d'un mécanicien\",author:\"Mécanicien Oro\",pages:['{\"text\": \"Astuce : un extracteur posé sur un gisement ne s\\'arrête jamais. Relie-le à une fonderie avec des convoyeurs et l\\'usine travaille pour toi.\"}','{\"text\": \"Tout tire son énergie du noyau de base. Ajoute des générateurs dans sa zone. Et garde un oeil sur la jauge : quand l\\'étoile frappe, sois chez toi.\"}']}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

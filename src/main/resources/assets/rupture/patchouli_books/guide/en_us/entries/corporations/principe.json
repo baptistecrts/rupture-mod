@@ -1,0 +1,25 @@
+{
+  "name": "Les quatre corporations",
+  "icon": "rupture:terminal",
+  "category": "rupture:corporations",
+  "sortnum": 0,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Quatre corporations financent ta peine. Chacune achète certains produits :$(li)$(6)Atlas Métallurgie$() : fer, plaques, alliage$(li)$(3)Cuprum Systèmes$() : cuivre, fils, circuits$(li)$(2)Halcyon Biotech$() : chitine, cristaux, charbon, baies"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(4)Orbis Défense$() : hélionite, poudre, or, alliage"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Chaque livraison rapporte des $(l)points de données$() (partagés entre tous les joueurs) et augmente la $(l)confiance$() de la corporation."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Confiance : niveau 1 à 60 points livrés, niveau 2 à 300, niveau 3 à 1200. Chaque niveau débloque de nouvelles offres au terminal."
+    }
+  ]
+}
