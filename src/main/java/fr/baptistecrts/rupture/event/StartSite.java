@@ -108,6 +108,12 @@ public final class StartSite {
         Vec3i size = template.getSize();
         int h = surface(level, bx, bz);
         BlockPos origin = new BlockPos(bx - size.getX() / 2, h - 2, bz - size.getZ() / 2);
+        // générer complètement les tronçons avant de poser l'épave (sinon la végétation repousse dedans)
+        for (int cx = (origin.getX() - 16) >> 4; cx <= (origin.getX() + size.getX() + 16) >> 4; cx++) {
+            for (int cz = (origin.getZ() - 16) >> 4; cz <= (origin.getZ() + size.getZ() + 16) >> 4; cz++) {
+                level.getChunk(cx, cz);
+            }
+        }
         // dégager les arbres au-dessus de l'épave
         for (int x = -2; x < size.getX() + 2; x++) {
             for (int z = -2; z < size.getZ() + 2; z++) {
@@ -119,6 +125,16 @@ public final class StartSite {
             }
         }
         template.placeInWorld(level, origin, origin, new StructurePlaceSettings(), level.random, 2);
+        for (int x = 0; x < size.getX(); x++) {
+            for (int z = 0; z < size.getZ(); z++) {
+                for (int y = 0; y < size.getY() + 2; y++) {
+                    BlockPos q = origin.offset(x, y, z);
+                    if (level.getBlockState(q).getBlock() instanceof net.minecraft.world.level.block.BushBlock) {
+                        level.setBlock(q, Blocks.AIR.defaultBlockState(), 2);
+                    }
+                }
+            }
+        }
         BlockPos spawn = origin.offset(SPAWN_OFFSET);
         level.setDefaultSpawnPos(spawn, 90F);
 
